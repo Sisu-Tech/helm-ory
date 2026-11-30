@@ -3,6 +3,17 @@ entries:
   example-idp:
   - apiVersion: v2
     appVersion: 26.2.0
+    created: "2026-11-30T11:49:05.829490257Z"
+    description: A Helm chart for deploying the reference implementation for the User
+      Login and Consent Flow in Kubernetes
+    digest: eb1d95a23175927697d28770171061a275231cd8f7367ef786a2d56a2bbe5506
+    name: example-idp
+    type: application
+    urls:
+    - https://github.com/Sisu-Tech/helm-ory/releases/download/example-idp-0.65.0/example-idp-0.65.0.tgz
+    version: 0.65.0
+  - apiVersion: v2
+    appVersion: 26.2.0
     created: "2026-11-27T12:37:37.716488699Z"
     description: A Helm chart for deploying the reference implementation for the User
       Login and Consent Flow in Kubernetes
@@ -24,6 +35,43 @@ entries:
     - https://github.com/Sisu-Tech/helm-ory/releases/download/example-idp-0.61.0/example-idp-0.61.0.tgz
     version: 0.61.0
   hydra:
+  - apiVersion: v2
+    appVersion: v26.2.0
+    created: "2026-11-30T11:49:06.130125651Z"
+    dependencies:
+    - alias: ory
+      name: ory-commons
+      repository: file://../ory-commons
+      version: 0.1.0
+    - alias: hydra-maester
+      condition: maester.enabled
+      name: hydra-maester
+      repository: file://../hydra-maester
+      version: 0.65.0
+    description: A Helm chart for deploying ORY Hydra in Kubernetes
+    digest: 04650a7007ede36315c0e1f3e99835e8d36d970420e33b20919190c269779cb0
+    home: https://www.ory.sh/
+    icon: https://raw.githubusercontent.com/ory/docs/master/docs/static/img/logo-hydra.svg
+    keywords:
+    - oauth2
+    - openid-connect
+    - openid
+    - oidc
+    - op
+    - api-security
+    - security
+    maintainers:
+    - email: hi@ory.sh
+      name: ORY Team
+      url: https://www.ory.sh/
+    name: hydra
+    sources:
+    - https://github.com/ory/hydra
+    - https://github.com/ory/k8s
+    type: application
+    urls:
+    - https://github.com/Sisu-Tech/helm-ory/releases/download/hydra-0.65.0-1/hydra-0.65.0-1.tgz
+    version: 0.65.0-1
   - apiVersion: v2
     appVersion: v26.2.0
     created: "2026-11-27T12:37:37.894855985Z"
@@ -138,6 +186,17 @@ entries:
   hydra-maester:
   - apiVersion: v2
     appVersion: v0.0.42
+    created: "2026-11-30T11:49:06.363413012Z"
+    description: A Helm chart for Kubernetes
+    digest: 5271bd6419b335afc527902937c946ffa81765f2fd35536afb4225342098ad59
+    icon: https://raw.githubusercontent.com/ory/docs/master/docs/static/img/logo-hydra.svg
+    name: hydra-maester
+    type: application
+    urls:
+    - https://github.com/Sisu-Tech/helm-ory/releases/download/hydra-maester-0.65.0/hydra-maester-0.65.0.tgz
+    version: 0.65.0
+  - apiVersion: v2
+    appVersion: v0.0.42
     created: "2026-11-27T12:37:38.159982631Z"
     description: A Helm chart for Kubernetes
     digest: 46e5eafab0395297f98cb500c01484358fa6855edeb82ce8f8ce0fef570d11ab
@@ -159,6 +218,37 @@ entries:
     - https://github.com/Sisu-Tech/helm-ory/releases/download/hydra-maester-0.61.0/hydra-maester-0.61.0.tgz
     version: 0.61.0
   keto:
+  - apiVersion: v2
+    appVersion: v26.2.0
+    created: "2026-11-30T11:49:06.586887972Z"
+    dependencies:
+    - alias: ory
+      name: ory-commons
+      repository: file://../ory-commons
+      version: 0.1.0
+    description: Access Control Policies as a Server
+    digest: ac652669fdca823e7d5c0369e4478eb6b6d86c79a69663d32a2bf3099ee70122
+    home: https://www.ory.sh/keto/
+    icon: https://raw.githubusercontent.com/ory/docs/master/docs/static/img/logo-keto.svg
+    keywords:
+    - rbac
+    - hrbac
+    - acl
+    - iam
+    - api-security
+    - security
+    maintainers:
+    - email: hi@ory.sh
+      name: ORY Team
+      url: https://www.ory.sh/
+    name: keto
+    sources:
+    - https://github.com/ory/keto
+    - https://github.com/ory/k8s
+    type: application
+    urls:
+    - https://github.com/Sisu-Tech/helm-ory/releases/download/keto-0.65.0/keto-0.65.0.tgz
+    version: 0.65.0
   - apiVersion: v2
     appVersion: v26.2.0
     created: "2026-11-27T12:37:38.371010063Z"
@@ -224,6 +314,22 @@ entries:
   kratos:
   - apiVersion: v2
     appVersion: v26.2.0
+    created: "2026-11-30T11:49:06.835552262Z"
+    dependencies:
+    - alias: ory
+      name: ory-commons
+      repository: file://../ory-commons
+      version: 0.1.0
+    description: A ORY Kratos Helm chart for Kubernetes
+    digest: 98b60c9f9e3d9c08e42e6698ad3052400b1a91f40ca37043a229481d4cb7058a
+    icon: https://raw.githubusercontent.com/ory/docs/master/docs/static/img/logo-kratos.svg
+    name: kratos
+    type: application
+    urls:
+    - https://github.com/Sisu-Tech/helm-ory/releases/download/kratos-0.65.0-1/kratos-0.65.0-1.tgz
+    version: 0.65.0-1
+  - apiVersion: v2
+    appVersion: v26.2.0
     created: "2026-11-27T12:37:38.555874721Z"
     dependencies:
     - alias: ory
@@ -273,6 +379,16 @@ entries:
   kratos-selfservice-ui-node:
   - apiVersion: v2
     appVersion: v0.13.0-4
+    created: "2026-11-30T11:49:07.161882847Z"
+    description: A Helm chart for ORY Kratos's example ui for Kubernetes
+    digest: e1e250347c7ee00ae4fa584220098cd39217c8f1815ae59b30cd03f3ba2c67b3
+    name: kratos-selfservice-ui-node
+    type: application
+    urls:
+    - https://github.com/Sisu-Tech/helm-ory/releases/download/kratos-selfservice-ui-node-0.65.0/kratos-selfservice-ui-node-0.65.0.tgz
+    version: 0.65.0
+  - apiVersion: v2
+    appVersion: v0.13.0-4
     created: "2026-11-27T12:37:38.729228153Z"
     description: A Helm chart for ORY Kratos's example ui for Kubernetes
     digest: 0b3a37f101dc006f0c5044500851ccc733d0c0e8530c89677cc8cdf46edd096a
@@ -292,6 +408,40 @@ entries:
     - https://github.com/Sisu-Tech/helm-ory/releases/download/kratos-selfservice-ui-node-0.61.0/kratos-selfservice-ui-node-0.61.0.tgz
     version: 0.61.0
   oathkeeper:
+  - apiVersion: v2
+    appVersion: v26.2.0
+    created: "2026-11-30T11:49:07.475735778Z"
+    dependencies:
+    - alias: oathkeeper-maester
+      condition: maester.enabled
+      name: oathkeeper-maester
+      repository: file://../oathkeeper-maester
+      version: 0.65.0
+    description: A Helm chart for deploying ORY Oathkeeper in Kubernetes
+    digest: 829f65ad61e7138e9a83effbb0a06ba5d0d9b32ca0eace2c29aa5c1728ecfe0f
+    home: https://www.ory.sh/
+    icon: https://raw.githubusercontent.com/ory/docs/master/docs/static/img/logo-oathkeeper.svg
+    keywords:
+    - zero-trust
+    - beyond-corp
+    - access-control
+    - reverse-proxy
+    - nginx
+    - envoy
+    - ambassador
+    - auth-filter
+    maintainers:
+    - email: office@ory.sh
+      name: ORY Team
+      url: https://www.ory.sh/
+    name: oathkeeper
+    sources:
+    - https://github.com/ory/oathkeeper
+    - https://github.com/ory/k8s
+    type: application
+    urls:
+    - https://github.com/Sisu-Tech/helm-ory/releases/download/oathkeeper-0.65.0/oathkeeper-0.65.0.tgz
+    version: 0.65.0
   - apiVersion: v2
     appVersion: v26.2.0
     created: "2026-11-27T12:37:38.891354745Z"
@@ -363,6 +513,33 @@ entries:
   oathkeeper-maester:
   - apiVersion: v1
     appVersion: v0.1.14
+    created: "2026-11-30T11:49:07.778984408Z"
+    description: A Helm chart for deploying ORY Oathkeeper Rule Controller in Kubernetes
+    digest: a5037661a9fbf2b7fe196a9d525a2bf65c5d19a07471559d2e4eb0bd698a121a
+    home: https://www.ory.sh/
+    icon: https://raw.githubusercontent.com/ory/docs/master/docs/static/img/logo-oathkeeper.svg
+    keywords:
+    - zero-trust
+    - beyond-corp
+    - access-control
+    - reverse-proxy
+    - nginx
+    - envoy
+    - ambassador
+    - auth-filter
+    maintainers:
+    - email: office@ory.sh
+      name: ORY Team
+      url: https://www.ory.sh/
+    name: oathkeeper-maester
+    sources:
+    - https://github.com/ory/oathkeeper
+    - https://github.com/ory/k8s
+    urls:
+    - https://github.com/Sisu-Tech/helm-ory/releases/download/oathkeeper-maester-0.65.0/oathkeeper-maester-0.65.0.tgz
+    version: 0.65.0
+  - apiVersion: v1
+    appVersion: v0.1.14
     created: "2026-11-27T12:37:39.07873243Z"
     description: A Helm chart for deploying ORY Oathkeeper Rule Controller in Kubernetes
     digest: ade7f5a0c0d22f4c0f9aadf357478140355084fd7af366cd1cc3a232870a43a8
@@ -426,4 +603,4 @@ entries:
     urls:
     - https://github.com/Sisu-Tech/helm-ory/releases/download/ory-commons-0.1.0/ory-commons-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-27T12:37:39.078788651Z"
+generated: "2026-11-30T11:49:07.779047574Z"
